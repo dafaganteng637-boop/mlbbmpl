@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MPL ID S18 Draft Pick</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>MPL ID Season 18: Draft Pick</b><span id="series"></span></header>
+<main>
+<section id="menu">
+  <h2>Pilih timmu</h2>
+  <div id="teams"></div>
+  <p class="note">Lawan dipilih acak. Format Best of 3, sisi biru dan merah bergantian tiap game. Nama tim dan pemain mengikuti roster MPL ID Season 18. Rating pemain dan kekuatan hero di game ini hanya fiktif untuk hiburan.</p>
+</section>
+<section id="draft" hidden>
+  <div id="status"></div>
+  <div id="bans"></div>
+  <div class="cols"><div id="mine"></div><div id="theirs"></div></div>
+  <div id="grid"></div>
+  <button id="ok" class="btn">Konfirmasi</button>
+</section>
+<section id="battle" hidden>
+  <div id="hud"></div>
+  <canvas id="cv" width="640" height="360"></canvas>
+  <div id="log"></div>
+  <div id="end"></div>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
