@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>16-0: MPL ID S18</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b>16-0 · MPL ID Season 18</b><span id="series"></span></header>
+<main>
+<section id="menu">
+  <h2>Kejar musim sempurna 16-0</h2>
+  <p class="note">Pilih 5 pemain MPL ID S18, satu per role, lalu simulasikan 16 laga musim reguler. Menang semua berarti 16-0.</p>
+  <button class="btn" data-m="free">Main bebas</button>
+  <button class="btn" data-m="daily">Tantangan harian</button>
+  <div class="roomrow"><input id="code" placeholder="Kode room, misal: geng123" maxlength="20"><button class="btn" data-m="room">Masuk room</button></div>
+  <p class="note">Room: teman yang memakai kode sama mendapat paket pemain dan hasil simulasi yang sama. Bandingkan skor lewat tombol Salin hasil.</p>
+  <div id="best" class="note"></div>
+</section>
+<section id="pick" hidden>
+  <div id="phead"></div>
+  <div id="cards"></div>
+  <div id="squad"></div>
+</section>
+<section id="season" hidden>
+  <div id="shead"></div>
+  <canvas id="sc" width="640" height="220"></canvas>
+  <div id="log"></div>
+  <div id="end"></div>
+</section>
+</main>
+<script src="data.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

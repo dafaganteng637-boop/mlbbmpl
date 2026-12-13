@@ -1,0 +1,46 @@
+:root{--bg:#0b1220;--panel:rgba(14,10,38,.72);--line:#26334f;--fg:#e6edf7;--mut:#8fa0bd;--gold:#e8b04a;--blue:#3b82f6;--red:#ef4444;box-sizing:border-box}
+@media (prefers-color-scheme:light){:root{--bg:#12062b;--panel:rgba(14,10,38,.72);--line:#cdd6e6;--fg:#e6edf7;--mut:#b7a9e0}}
+*{box-sizing:inherit}
+body{margin:0;background:#12062b url(bg.jpg) center/cover fixed no-repeat;min-height:100vh;color:var(--fg);font-family:"Trebuchet MS",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{background:rgba(10,4,28,.6);backdrop-filter:blur(4px);display:flex;justify-content:space-between;padding:12px 14px;border-bottom:2px solid var(--gold)}
+main{max-width:720px;margin:auto;padding:12px}
+h2{margin:6px 0 10px;font-size:20px}
+#teams{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.team{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:8px;padding:10px;text-align:left;font:inherit;cursor:pointer}
+.team small{display:block;color:var(--mut);margin-top:4px;font-size:11px}
+.note{color:var(--mut);background:rgba(10,4,28,.5);padding:8px;border-radius:8px;font-size:13px}
+#status{font-size:18px;font-weight:700;margin-bottom:8px}
+#bans{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;font-size:12px;color:var(--mut)}
+#bans div{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.slot{display:flex;align-items:center;justify-content:space-between;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin-bottom:4px;font-size:13px;min-height:44px;width:100%;color:var(--fg);font-family:inherit;text-align:left}
+.slot small{color:var(--mut);display:block}
+.slot.sel{outline:2px solid var(--gold)}
+.mine .slot{border-left:4px solid var(--blue)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(72px,1fr));gap:6px;margin:10px 0}
+.hero{background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--fg);font:inherit;font-size:11px;padding:6px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:3px}
+.hero:disabled{opacity:.3;cursor:default}
+.hero.sel{outline:2px solid var(--gold)}
+.chip{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;font-weight:700;font-size:12px;color:#fff}
+.chip.sm{width:22px;height:22px;font-size:9px}
+.cA{background:#b91c1c}.cF{background:#c2410c}.cM{background:#7c3aed}.cK{background:#0f766e}.cT{background:#1d4ed8}
+.btn{background:var(--gold);color:#1a1200;border:0;border-radius:8px;padding:12px 18px;font:inherit;font-weight:700;width:100%;cursor:pointer}
+.btn:disabled{opacity:.4}
+#hud{display:flex;justify-content:space-between;font-weight:700;margin-bottom:6px;font-size:14px}
+canvas{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:rgba(14,42,30,.85)}
+#log{font-size:12px;color:var(--mut);min-height:60px;margin-top:6px}
+#end{margin-top:8px;text-align:center;font-size:18px;font-weight:700}
+#end .btn{margin-top:8px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+.btn{margin:6px 0}
+.roomrow{display:flex;gap:8px;align-items:center}
+.roomrow .btn{width:auto;white-space:nowrap}
+input{flex:1;min-width:0;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:12px;font:inherit}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.pc{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:8px;padding:10px;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.pc span{font-size:11px;color:var(--mut)}
+.pc em{font-style:normal;font-size:26px;font-weight:700;color:var(--gold)}
+#squad{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px}
+.sq{background:var(--panel);border-left:4px solid var(--c);border-radius:6px;padding:4px 8px;font-size:12px}
+.sq em{font-style:normal;color:var(--gold)}
+#shead h2{margin:0 0 6px}
